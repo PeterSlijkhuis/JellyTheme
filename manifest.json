@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/PeterSlijkhuis/JellyTheme/main/assets/banner.png",
     "versions": [
       {
+        "version": "1.0.16.0",
+        "changelog": "Update YoutubeExplode 6.6.3 -> 6.6.4, to keep YouTube downloads working.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/PeterSlijkhuis/JellyTheme/releases/download/v1.0.16.0/jellytheme_1.0.16.0.zip",
+        "checksum": "e252f2f3d1a2e7ccd6a1300e28916e43",
+        "timestamp": "2026-12-01T22:37:17Z"
+      },
+      {
         "version": "1.0.15.0",
         "changelog": "Update YoutubeExplode 6.6.2 -> 6.6.3, to keep YouTube downloads working.",
         "targetAbi": "12.1.0.0",
